@@ -1,0 +1,168 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Vika</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Сцена 0: Разблокировка -->
+    <section id="scene-unlock" class="scene active">
+        <div class="content">
+            <h1 class="title-small">Надень наушники. Сделай громче.</h1>
+            <button id="btn-play" class="epic-btn">PLAY</button>
+        </div>
+    </section>
+
+    <!-- Сцена 1: Интро (Заставка) -->
+    <section id="scene-intro" class="scene">
+        <div id="flash"></div>
+        <div class="intro-text-container">
+            <h1 class="intro-text" id="text-1">В этом огромном мире...</h1>
+            <h1 class="intro-text" id="text-2">Среди миллионов путей...</h1>
+            <h1 class="intro-text" id="text-3">Я искал искру.</h1>
+            <h1 class="intro-text" id="text-4">И нашел пламя.</h1>
+            <h1 class="intro-text epic-name" id="text-5">ВИКА</h1>
+        </div>
+    </section>
+
+    <!-- Сцена 2: Основное действие (Пролог) -->
+    <section id="scene-main" class="scene">
+        <div class="content">
+            <h2 class="main-title">Now That We're Dead</h2>
+            <p class="main-desc">Открой то, что скрыто во тьме.</p>
+
+            <!-- Контейнер для 3D -->
+            <div class="interactive-cards" id="cards-container">
+                <div class="card" id="card-1">
+                    <div class="card-inner">
+                        <h3>Свет</h3>
+                        <p class="card-text">Твоя улыбка прорезает любую темноту. Ты заставляешь этот мир сиять иначе.</p>
+                    </div>
+                </div>
+                <div class="card" id="card-2">
+                    <div class="card-inner">
+                        <h3>Глубина</h3>
+                        <p class="card-text">С тобой хочется говорить вечно. В твоих мыслях я нашел океан, в котором готов утонуть.</p>
+                    </div>
+                </div>
+                <div class="card" id="card-3">
+                    <div class="card-inner">
+                        <h3>Сила</h3>
+                        <p class="card-text">Мы только начинаем этот путь. И он будет легендарным.</p>
+                    </div>
+                </div>
+            </div>
+            <button id="btn-next" class="epic-btn hidden">Шагнуть в вечность</button>
+        </div>
+    </section>
+
+    <!-- Сцена 3: Эпилог и Аутро (Титры) -->
+    <section id="scene-outro" class="scene">
+
+        <!-- Эпилог (Скрытые фразы) -->
+        <div id="epilogue-container" class="content">
+            <h2 class="epilogue-text" id="epi-1">Говорят, вечность — это слишком долго.</h2>
+            <h2 class="epilogue-text" id="epi-2">Но с тобой...</h2>
+            <h2 class="epilogue-text" id="epi-3">Я готов рискнуть.</h2>
+        </div>
+
+        <!-- Титры (Аутро) -->
+        <div id="credits-container">
+            <div class="credit-block">
+                <h4>Режиссер и создатель</h4>
+                <h2>Михаил</h2>
+            </div>
+
+            <div class="credit-block">
+                <h4>Муза и ведущая роль</h4>
+                <h2>Мадмуазель</h2>
+            </div>
+
+            <div class="credit-block">
+                <h4>Визуальные эффекты и 3D-среда</h4>
+                <h2>Михаил</h2>
+            </div>
+
+            <div class="credit-block">
+                <h4>Главный спонсор моей бессонницы</h4>
+                <h2>Соблазнительница</h2>
+            </div>
+
+            <div class="credit-block">
+                <h4>Сценарий и глубочайшие мысли</h4>
+                <h2>Михаил</h2>
+            </div>
+
+            <div class="credit-block">
+                <h4>Лучший свайп вправо за всю историю человечества</h4>
+                <h2>Случился у Михаила</h2>
+            </div>
+
+            <div class="credit-block">
+                <h4>Ответственная за учащенный пульс и мурашки</h4>
+                <h2>Мадмуазель</h2>
+            </div>
+
+            <div class="credit-block">
+                <h4>Звуковой дизайн и механизм синхронизации</h4>
+                <h2>Михаил</h2>
+            </div>
+
+            <div class="credit-block">
+                <h4>Арендатор моих мыслей (без оплаты ЖКХ)</h4>
+                <h2>Вика</h2>
+            </div>
+
+            <div class="credit-block">
+                <h4>Обладательница самых незаконно красивых изгибов</h4>
+                <h2>Сама знаешь кто...</h2>
+            </div>
+
+            <div class="credit-block">
+                <h4>Главный генератор нескромных фантазий</h4>
+                <h2>Тоже она</h2>
+            </div>
+
+            <div class="credit-block">
+                <h4>Будущая монополистка всех моих худи</h4>
+                <h2>Муза моя</h2>
+            </div>
+
+            <div class="credit-block">
+                <h4>Украденное сердце</h4>
+                <h2>У Михаила</h2>
+                <p style="color: #888; font-family: 'Montserrat', sans-serif; font-size: 1rem; margin-top: 10px;">(Преступница не поймана, но подозреваемая чертовски красива)</p>
+            </div>
+
+            <div class="credit-block">
+                <h4>Звуковая дорожка</h4>
+                <h2>Metallica — Now That We're Dead</h2>
+            </div>
+
+            <div class="credit-block">
+                <h4>Особая благодарность</h4>
+                <h2>Алгоритмам ДайВинчика и Судьбе</h2>
+            </div>
+
+            <div class="credit-block end-logo">
+                <h2>НАВСЕГДА</h2>
+                <p>2026</p>
+            </div>
+        </div>
+
+        <!-- ФИНАЛЬНАЯ КНОПКА (Скрыта по умолчанию) -->
+        <button id="btn-close" class="epic-btn hidden">Закрыть</button>
+
+    </section>
+
+    <canvas id="particles"></canvas>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
